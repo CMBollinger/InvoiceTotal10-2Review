@@ -1,0 +1,17 @@
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.exe
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.deps.json
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.runtimeconfig.json
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.dll
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\bin\Debug\net7.0-windows\InvoiceTotal.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.frmInvoiceTotal.resources
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.frmSalesTax.resources
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.csproj.GenerateResource.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.AssemblyInfoInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.AssemblyInfo.cs
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.csproj.CoreCompileInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.dll
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\refint\InvoiceTotal.dll
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\InvoiceTotal.genruntimeconfig.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch10\InvoiceTotal\InvoiceTotal\obj\Debug\net7.0-windows\ref\InvoiceTotal.dll
